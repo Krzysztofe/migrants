@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-accent: #34669f;
+  --color-accent: #b91c25;
   --color-accent-dark: #930000;
   --color-accent-light: #f19e9d;
   --color-accent-lighter: #ffb3b3;
   --color-accent-opacity: #ff8b8b;
 
-  --color-bg: #ef1a1a;
+  --color-bg: #f5f1e8;
   --color-bg-dark: #ff881b;
   --color-bg-light: rgb(251 251 251);
 
-  --color-font: #000000;
-  --color-gray-primary: #c8c2c2;
+  --color-font: #202020;
+  --color-gray-primary: #9b9d96;
   --color-gray-light: #f4f4f4;
   --color-gray-dark: #5c5c5c;
   --color-error: rgb(231 0 0);
@@ -25,7 +25,7 @@
   --text-lg: 2.3rem;
   --text-lg-plus: 2.8rem;
   --text-xl: 4rem;
-  --text-2xl: clamp(6.5rem, 15vw, 13rem);
+  --text-2xl: 4rem;
   --text-3xl: 11rem;
 
   --spacing-sm: 2rem;
@@ -66,6 +66,7 @@
   :root {
     --text-lg-plus: 3.5rem;
     --text-xl: 4.7rem;
+    --text-2xl: 6rem;
     --text-3xl: 12rem;
   }
 }
@@ -79,13 +80,14 @@ body {
   font-size: var(--text-base);
   color: var(--color-font);
   font-family: var(--font-inter);
+  background-color: var(--color-bg);
 }
 
 h1,
 h2 {
   font-family: var(--font-haettenschweiler);
-  line-height: 0.9;
-  letter-spacing: 1;
+  /* line-height: 0.9;
+  letter-spacing: 1; */
 }
 
 h3 {

@@ -6,7 +6,7 @@ import MobileMenu from "./MobileMenu";
 
 const Header = async () => {
   return (
-    <header className="sticky top-0 z-20 border-b-6 border-accent bg-gray-primary">
+    <header className="sticky top-0 z-20 border-b-6 border-gray-primary bg-bg">
       <div className="container flex items-center justify-between py-4">
         <Link href="/">
           <Image

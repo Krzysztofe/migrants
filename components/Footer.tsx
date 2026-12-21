@@ -7,16 +7,18 @@ const Footer = async () => {
   const t = await getTranslations("footer");
 
   return (
-    <footer className="bg-gray-light    border-t-6 border-accent">
-      <div className="container">
-        {t(`contact`)}{" "}
-        <ButtonLink link="https://www.facebook.com/STLPOL" target="_blank">
-          Facebook
-        </ButtonLink>
-        <ButtonLink link="https://www.instagram.com/sindicatolatampl/">
-          Instagram
-        </ButtonLink>
-        <div>E-mail: komisja.latam@ozzip.pl</div>
+    <footer className="">
+      <div className=" bg-accent text-white">
+        <div className="container ">
+          {t(`contact`)}{" "}
+          <ButtonLink link="https://www.facebook.com/STLPOL" target="_blank">
+            Facebook
+          </ButtonLink>
+          <ButtonLink link="https://www.instagram.com/sindicatolatampl/">
+            Instagram
+          </ButtonLink>
+          <div>E-mail: komisja.latam@ozzip.pl</div>
+        </div>
       </div>
       <div className="container bg-gray-light  py-26 flex flex-col gap-20 md:flex-row">
         <div>

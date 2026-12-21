@@ -72,7 +72,7 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
                     }
                     aria-expanded={isOpen}
                     aria-controls={`submenu-${item.label}`}
-                    className={`m-auto relative !px-2 font-semibold text-white transition-transform duration-200 ${
+                    className={`m-auto relative !text-font !px-2 font-semibold transition-transform duration-200 ${
                       isDropdownActive ? "!text-accent" : "hover:scale-110"
                     }`}
                   >
