@@ -75,8 +75,8 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="bg-[url('/images/hero-img.jpg')] bg-cover bg-center">
-        <div className="bg-black/60">
+      <section className="bg-[url('/images/hero.webp')] bg-cover bg-center">
+        <div className="bg-black/30">
           <div className="container flex flex gap-10 py-20 ">
             <div className="flex-1 flex flex-col  justify-center">
               <h1 className="text-2xl text-white">{t("heroHeader")}</h1>
@@ -100,7 +100,7 @@ export default async function HomePage() {
                 </ButtonLink> */}
               </div>
             </div>
-            <div className=" flex justify-center items-center hidden xl:flex">
+            {/* <div className=" flex justify-center items-center hidden xl:flex">
               <Image
                 src="/icons/logo-black.png"
                 alt="Logo"
@@ -110,7 +110,7 @@ export default async function HomePage() {
                 priority
                 unoptimized
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
@@ -118,10 +118,7 @@ export default async function HomePage() {
         <div className="container">
           <div className=" my-22 lg:flex  gap-10">
             <div className="flex-1 ">
-              <AccentHeader
-                message="Twoje prawa nie mają granic."
-                className="!mb-10"
-              />
+              <AccentHeader message={t("whoWeAre")} className="!mb-10" />
 
               {/* <div className="relative h-100">
                 <Image
@@ -134,10 +131,8 @@ export default async function HomePage() {
               {/* <p className="text-xs text-right mb-10">Fot. Julia Różańska</p> */}
             </div>
             <div className="flex-1">
-              <p className="">
-                Zrozum swoją umowę, poznaj sposoby reagowania na problemy w
-                pracy i znajdź sprawdzone informacje o życiu w Polsce.
-              </p>
+              <p className="">{t("whoWeAreMessage-1")}</p>
+              <p className="">{t("whoWeAreMessage-2")}</p>
               {/* <p className="mt-8">
                 Jak pokazują jednak doświadczenia związków zawodowych, w Polsce
                 prawo do strajku mamy tylko na papierze. Wciąż podlegamy
@@ -164,8 +159,37 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-
       <section>
+        <div className="container grid gap-4 my-16">
+          <h2 className="font-extrabold">{t("whatWeDo")}</h2>
+          <p>{t("whatWeDoMessage-1")}</p>
+          <p>{t("whatWeDoMessage-2")}</p>
+          <p>{t("whatWeDoMessage-3")}</p>
+          <p>{t("whatWeDoMessage-4")}</p>
+          <p>{t("whatWeDoMessage-5")}</p>
+          <p>{t("whatWeDoMessage-6")}</p>
+        </div>
+      </section>
+      <section>
+        <div className="container grid gap-4 my-16">
+          <h2 className="font-extrabold">{t("joinUnion")}</h2>
+          <p>{t("joinUnionMessage")}</p>
+        </div>
+      </section>
+      <section>
+        <div className="container grid gap-4 my-16">
+          <h2 className="font-extrabold">{t("perspectives")}</h2>
+          <p>{t("perspectivesMessage-1")}</p>
+          <p>{t("perspectivesMessage-2")}</p>
+          <p>- {t("perspectivesMessage-3")}</p>
+          <p>- {t("perspectivesMessage-4")}</p>
+          <p>- {t("perspectivesMessage-5")}</p>
+          <p>{t("perspectivesMessage-6")}</p>
+          <p>{t("perspectivesMessage-7")}</p>
+        </div>
+      </section>
+
+      {/* <section>
         <div className="container">
           <SideBorder />
         </div>
@@ -205,8 +229,8 @@ export default async function HomePage() {
             </ul>
           </SuspenseErrorBoundary>
         </div>
-      </section>
-      <section>
+      </section> */}
+      {/* <section>
         <div className="container">
           <SideBorder />
         </div>
@@ -242,7 +266,7 @@ export default async function HomePage() {
             }
           </SuspenseErrorBoundary>
         </div>
-      </section>
+      </section> */}
     </>
   );
 }

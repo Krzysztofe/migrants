@@ -16,7 +16,7 @@
     "callToAction": "Wezwanie"
   },
   "header": {
-    "heroHeader": "Migranici",
+    "heroHeader": "Komisja Pracowników i Pracownic z Ameryki Łacińskiej w Polsce",
     "heroSubheader": "Podtytuł",
     "heroBtn": "Kontakt ze związkiem"
   },
@@ -29,13 +29,33 @@
   },
 
   "home": {
-    "heroHeader": "Migranici",
+    "heroHeader": "Komisja Pracowników i Pracownic z Ameryki Łacińskiej w Polsce",
     "heroSubheader": "Podtytuł",
     "heroBtn": "Kontakt ze związkiem",
     "news": "Aktualności",
     "newsBtn": "Wszystkie aktualności",
     "upcoming": "Zapowiedzi",
-    "upcomingBtn": "Wszystkie zapowiedzi"
+    "upcomingBtn": "Wszystkie zapowiedzi",
+    "whoWeAre": "Kim jesteśmy?",
+    "whoWeAreMessage-1": "Jesteśmy Związkiem Pracowników Latynoamerykańskich w Polsce, komisją działającą w ramach związku zawodowego OZZ Inicjatywa Pracownicza. Staramy się jednoczyć, doradzać i wspierać pracowników z Ameryki Łacińskiej, tworząc przestrzenie służące informowaniu, wsparciu i uczestnictwu.",
+    "whoWeAreMessage-2": "Łączy nas wspólny język oraz chęć poznania naszych potrzeb, praw i obowiązków jako pracowników.",
+    "whatWeDo": "Czym się zajmujemy?",
+    "whatWeDoMessage-1": "Nasza praca polega na informowaniu o prawach pracowniczych, wysłuchiwaniu i towarzyszeniu tym, którzy potrzebują wskazówek, wspieraniu w monitorowaniu sytuacji w miejscu pracy, ułatwianiu komunikacji oraz promowaniu wiedzy na temat naszych obowiązków i odpowiedzialności.",
+    "whatWeDoMessage-2": "Poprzez spotkania, warsztaty, zgromadzenia i działania informacyjne staramy się, aby więcej osób poznało swoje prawa, wiedziało, gdzie szukać pomocy, oraz zrozumiało, jak ważne jest, by nie zmagać się samotnie z trudnościami w pracy.",
+    "whatWeDoMessage-3": "Kiedy kilka osób boryka się z tym samym problemem w pracy, wspieramy je, aby mogły się zorganizować, wspólnie zdecydować, co chcą zmienić, i przedstawić to pracodawcy.",
+    "whatWeDoMessage-4": "Budujemy społeczność lepiej poinformowaną, bardziej zaangażowaną i zjednoczoną. Każda porada, każde wsparcie i każda osoba, która do nas przychodzi, to kolejny krok naprzód.",
+    "whatWeDoMessage-5": "Związek zawodowy istnieje bowiem nie tylko po to, by reagować na problemy, ale także po to, by im zapobiegać, informować, organizować i wzmacniać pracowników.",
+    "whatWeDoMessage-6": "Naszą największą siłą jest jedność i zaangażowanie wszystkich.",
+    "joinUnion": "Co oznacza przystąpienie do związku?",
+    "joinUnionMessage": "Przystępując do związku, możesz zwrócić się do niego, jeśli masz problem w pracy, i poprosić o wsparcie w obronie swoich praw. Możesz również ubiegać się o pomoc prawną, społeczną lub materialną, w zależności od dostępnych zasobów. Jako członek związku możesz uczestniczyć w zebraniach, proponować tematy do omówienia, głosować oraz kandydować na stanowiska związkowe.",
+    "perspectives": "Perspektywy na nadchodzący rok",
+    "perspectivesMessage-1": "Naszym celem będzie dalsze wzmacnianie naszej organizacji i rozszerzanie naszej wspólnej działalności.",
+    "perspectivesMessage-2": "Wśród wyznaczonych celów znajdują się:",
+    "perspectivesMessage-3": "Wspieranie kampanii strajkowej oraz działań organizacyjnych pracowników.",
+    "perspectivesMessage-4": "Poszukiwanie i rozwijanie projektów, które pozwolą nam wzmocnić strukturę i zaangażowanie związkowe.",
+    "perspectivesMessage-5": "Nawiązywanie kontaktów i integracja z innymi społecznościami międzynarodowymi, poszerzając naszą sieć współpracy i wsparcia",
+    "perspectivesMessage-6": "Chcemy dalej się rozwijać, zjednoczyć głosy i tworzyć przestrzenie, w których pracownicy mogą uczestniczyć, zdobywać informacje i organizować się.",
+    "perspectivesMessage-7": "Droga przed nami jest długa, a każda osoba, która do nas dołącza, przyczynia się do jej urzeczywistnienia."
   },
 
   "LabourLawPage": {

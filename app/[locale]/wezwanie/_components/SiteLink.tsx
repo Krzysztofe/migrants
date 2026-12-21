@@ -14,13 +14,18 @@ const SiteLink = () => {
   const currentUrl = window.location.href;
 
   return (
-    <div>
-      <p className="text-accent">{title}</p>
-      <p className="text-lg">{header}</p>
-      <p>{description}</p>
-      <p ref={linkRef}>{currentUrl}</p>
+    <div className="text-white">
+      <div className="mr-auto md:w-2/3">
+        {" "}
+        <h2 className="text-xl mb-10">{header}</h2>
+        <p className="text-gray-light">{description}</p>
+        <p className="text-gray-light" ref={linkRef}>
+          {currentUrl}
+        </p>
+      </div>
+
       <Button variant="primary" onClickAction={handleCopyText}>
-        {isCopied ? copyLink : copied}
+        {isCopied ? copied : copyLink}
       </Button>
     </div>
   );

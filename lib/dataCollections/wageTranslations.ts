@@ -2,7 +2,8 @@ export const wageTranslations = {
   pl: {
     title: "Przedsądowe wezwanie do zapłaty",
     heading: "Pracodawca nie wypłacił pensji?",
-    description: "Wypełnij formularz, a pismo do pracodawcy powstanie obok.",
+    description:
+      "Wypełnij formularz, a pismo do pracodawcy powstanie obok. Zapisz je jako plik Word albo PDF, wydrukuj, podpisz i wyślij listem poleconym za potwierdzeniem odbioru. Zachowaj kopię i potwierdzenie nadania.",
     formHeaders: {
       letter: "PISMO",
       yourData: "TWOJE DANE",
@@ -79,7 +80,7 @@ export const wageTranslations = {
     filledFields: "Zaznacz 'Nie jestem robotem'  i pobierz pismo.",
     getField: "Pobierz pismo",
     templateSubtitle:
-      "Miejsca zaznaczone kolorem należy uzupełnić. Treść odpowiada wzorowi związku. Plik Word możesz po zapisaniu dowolnie poprawić.",
+      "Treść pisma odpowiada wzorowi związku. Plik Word możesz po zapisaniu dowolnie poprawić.",
     warning:
       "Formularz pomaga przygotować pismo, ale nie jest poradą prawną. Roszczenia o wynagrodzenie przedawniają się po 3 latach. Jeśli pracodawca nie zapłaci w terminie, możesz złożyć pozew do sądu pracy (przy umowie o pracę) albo do sądu cywilnego (przy umowie zlecenia lub o dzieło) i zawiadomić Państwową Inspekcję Pracy.",
     copyLinkSection: {
@@ -87,8 +88,8 @@ export const wageTranslations = {
       header: "Pracujesz z kimś, kto też nie dostał pensji?",
       description:
         "Twoja szansa na odzyskanie pensji znacznie wzrasta, gdy ten formularz wypełnią Twoi koledzy z pracy, którzy mają ten sam problem. Przekaż im link do formularza.",
-      copyLink: "Kopiuj link",
-      copied: "Skopiowano",
+      copyLink: "Kopiuj link do formularza",
+      copied: "Skopiowano link do formularza",
     },
   },
   en: {

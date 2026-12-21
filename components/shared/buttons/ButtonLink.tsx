@@ -38,7 +38,7 @@ export default function ButtonLink({
       aria-label={ariaLabel}
       aria-current={ariaCurrent}
       download={download}
-      className={`block cursor-pointer text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${VARIANTS[variant]} ${className ?? ""} `}
+      className={`block w-fit cursor-pointer text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${VARIANTS[variant]} ${className ?? ""} `}
     >
       {children}
     </Link>
