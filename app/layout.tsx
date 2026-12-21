@@ -9,9 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Dość zakazu strajków",
-  description:
-    "Kampania na rzecz zmiany ustawy o rozwiązywaniu sporów zbiorowych",
+  title: "Komisja Pracowników i Pracownic z Ameryki Łacińskiej w Polsce",
+  description: "Komisja Pracowników i Pracownic z Ameryki Łacińskiej w Polsce",
 };
 
 export default function RootLayout({

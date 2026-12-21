@@ -11,7 +11,7 @@ import { Post } from "../models/postModel";
 import { getTranslations } from "next-intl/server";
 
 export const metadata: Metadata = {
-  title: "Dość zakazu strajków",
+  title: "Komisja Pracowników i Pracownic z Ameryki Łacińskiej w Polsce",
 };
 
 export default async function HomePage() {
