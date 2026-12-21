@@ -6,7 +6,7 @@ const TranslateCallToAction = () => {
   const { translations } = useWageLanguage();
   const { title, header, description } = translations.copyLinkSection;
 
-  return <CallTo>{ch}</CallTo>;
+  return <CallTo>kkkk</CallTo>;
 };
 
 export default TranslateCallToAction;
