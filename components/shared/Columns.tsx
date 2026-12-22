@@ -19,7 +19,7 @@ const Columns = ({ columns }: Props) => {
       {columns.map(({ id, header, subHeader, btnMsg, link }) => (
         <li
           key={id}
-          className=" border-t-4 border-t-accent border-gray-primary p-10 flex-1 bg-white flex flex-col"
+          className="border border-gray-primary border-t-4 border-t-accent p-10 flex-1 bg-white flex flex-col"
         >
           {header && (
             <h3 className="font-extrabold text-lg-plus leading-none mb-8">

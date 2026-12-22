@@ -31,12 +31,12 @@ const MobileMenu = () => {
         ariaLabel={isOpenMenu ? "Zamknij menu" : "Otwórz menu"}
         aria-expanded={isOpenMenu}
       >
-        <Icon icon="hamburger" size={30} className="bg-white" />
+        <Icon icon="hamburger" size={30} className="bg-font" />
       </Button>
 
       {/* Mobile menu */}
       <nav
-        className={` fixed right-0 top-0 z-40 h-screen transform bg-black shadow-xl transition-transform duration-300 ease-in-out ${
+        className={` fixed right-0 top-0 z-40 h-screen transform bg-bg shadow-xl transition-transform duration-300 ease-in-out ${
           isOpenMenu ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -49,7 +49,7 @@ const MobileMenu = () => {
             ariaLabel="Zamknij menu"
             aria-expanded={isOpenMenu}
           >
-            <Icon icon="xmark" size={30} className="bg-white a" />
+            <Icon icon="xmark" size={30} className="bg-font" />
           </Button>
 
           <div className="h-full overflow-y-auto p-20 ">

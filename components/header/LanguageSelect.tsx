@@ -57,7 +57,7 @@ const LanguageSelect = () => {
   return (
     <div>
       <FormProvider {...methods}>
-        <form className="w-1/3" onSubmit={(e) => e.preventDefault()}>
+        <form className="w-[12rem]" onSubmit={(e) => e.preventDefault()}>
           <SelectFieldController
             name="language"
             options={categorySelectOptions.map(({ value, floatingLabel }) => ({
@@ -65,6 +65,7 @@ const LanguageSelect = () => {
               label: floatingLabel,
             }))}
             onChangeAction={handleLanguageChange}
+            isError={false}
           />
         </form>
       </FormProvider>

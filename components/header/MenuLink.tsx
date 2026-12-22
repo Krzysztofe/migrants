@@ -17,8 +17,8 @@ const MenuLink = ({ label, href, onClick }: Props) => {
     <div onClick={onClick} className="flex justify-center">
       <ButtonLink
         link={href}
-        className={`inline-block relative font-semibold !text-font transition-transform duration-200 !px-2
-    ${isActive ? "!text-accent" : "hover:scale-110"}
+        className={`inline-block relative font-semibold  transition-transform duration-200 !px-2
+    ${isActive ? "!text-accent" : " !text-font hover:scale-110"}
   `}
       >
         {label}

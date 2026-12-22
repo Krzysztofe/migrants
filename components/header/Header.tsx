@@ -14,20 +14,21 @@ const Header = async () => {
             alt="Logo"
             width={150}
             height={100}
-            className="mr-4 h-auto w-[4rem]"
+            className="mr-4 h-auto w-[5rem]"
             priority
             unoptimized
           />
         </Link>
 
-        <nav className="hidden w-full lg:block">
-          <MenuList variant="desktop" />
+        <nav className="hidden w-full lg:flex items-center justify-between">
+          <MenuList variant="desktop" />{" "}
+          {/* <div className="ml-auto">
+            <LanguageSelect />
+          </div> */}
         </nav>
 
         <MobileMenu />
       </div>
-
-      <LanguageSelect />
     </header>
   );
 };

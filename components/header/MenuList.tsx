@@ -7,6 +7,7 @@ import Button from "../shared/buttons/Button";
 import { useState } from "react";
 import Icon from "@/components/shared/Icon";
 import { useTranslations } from "next-intl";
+import LanguageSelect from "./LanguageSelect";
 
 type Props = {
   variant: "desktop" | "mobile";
@@ -72,8 +73,10 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
                     }
                     aria-expanded={isOpen}
                     aria-controls={`submenu-${item.label}`}
-                    className={`m-auto !border-none !bg-transparent relative !text-font !px-2 font-semibold transition-transform duration-200 ${
-                      isDropdownActive ? "!text-accent" : "hover:scale-110"
+                    className={`m-auto !border-none !bg-transparent relative !px-2 font-semibold transition-transform duration-200 ${
+                      isDropdownActive
+                        ? "!text-accent"
+                        : "hover:scale-110 !text-font"
                     }`}
                   >
                     {t(item.label)}
@@ -116,6 +119,7 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
             </li>
           );
         })}
+        <LanguageSelect />
       </ul>
     </>
   );

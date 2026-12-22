@@ -14,8 +14,8 @@ type Props<T extends FieldValues> = {
   label?: string;
   defaultValue?: string;
   onChangeAction?: (name: string, value: string) => void | Promise<void>;
-  variant?: "horizontal";
   className?: string;
+  isError?: boolean;
 };
 
 export const SelectFieldController = <T extends FieldValues>(
@@ -55,6 +55,7 @@ export const SelectFieldController = <T extends FieldValues>(
             field.onChange(val);
             props.onChangeAction?.(props.name, val);
           }}
+          isError={props.isError}
         />
       )}
     />
