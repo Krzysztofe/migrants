@@ -31,7 +31,7 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
   const ulClass =
     variant === "desktop"
       ? "flex w-full items-center justify-end"
-      : "mt-24 flex flex-col px-6";
+      : "mt-24 flex flex-col-reverse px-6";
 
   const dropdownClass =
     variant === "desktop"
