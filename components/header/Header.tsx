@@ -22,9 +22,6 @@ const Header = async () => {
 
         <nav className="hidden w-full xl:flex items-center justify-between">
           <MenuList variant="desktop" />{" "}
-          {/* <div className="ml-auto">
-            <LanguageSelect />
-          </div> */}
         </nav>
 
         <MobileMenu />

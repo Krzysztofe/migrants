@@ -229,7 +229,11 @@ export default async function HomePage() {
               <p className="mb-4">{t("perspectivesMessage-2")}</p>
               <p className="flex gap-4 ">
                 {" "}
-                <Icon icon={"check"} size={20} className={`!bg-accent`} />{" "}
+                <Icon
+                  icon={"check"}
+                  size={20}
+                  className={`!bg-accent shrink-0`}
+                />{" "}
                 {t("perspectivesMessage-3")}
               </p>
               <p className="flex  gap-4">

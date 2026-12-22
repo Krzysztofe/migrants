@@ -57,7 +57,10 @@ const LanguageSelect = () => {
   return (
     <div>
       <FormProvider {...methods}>
-        <form className="w-[6rem]" onSubmit={(e) => e.preventDefault()}>
+        <form
+          className="w-[6rem] m-auto [&_button]:!bg-transparent [&_button]:border-none [&_button]:font-semibold"
+          onSubmit={(e) => e.preventDefault()}
+        >
           <SelectFieldController
             name="language"
             options={categorySelectOptions.map(({ value, floatingLabel }) => ({
