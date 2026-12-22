@@ -31,7 +31,7 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
   const ulClass =
     variant === "desktop"
       ? "flex w-full items-center justify-end"
-      : "mt-24 flex flex-col-reverse px-6";
+      : " flex flex-col px-6";
 
   const dropdownClass =
     variant === "desktop"
@@ -49,6 +49,12 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
       )}
 
       <ul className={`${ulClass} relative z-40 gap-8`}>
+        {variant !== "desktop" && (
+          <div className="flex items-center m-auto gap-2">
+            <Icon icon="globe" size={20} className={`transit`} />{" "}
+            <LanguageSelect />
+          </div>
+        )}
         {menuItems.map((item) => {
           const hasChildren = "children" in item;
           const isOpen = openSubMenu === item.label;
@@ -119,7 +125,12 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
             </li>
           );
         })}
-        <LanguageSelect />
+        {variant === "desktop" && (
+          <div className="flex items-center gap-2 w-fit">
+            <Icon icon="globe" size={20} className={`transit`} />{" "}
+            <LanguageSelect />
+          </div>
+        )}
       </ul>
     </>
   );

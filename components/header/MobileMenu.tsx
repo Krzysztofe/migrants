@@ -52,7 +52,7 @@ const MobileMenu = () => {
             <Icon icon="xmark" size={30} className="bg-font" />
           </Button>
 
-          <div className="h-full overflow-y-auto p-20 ">
+          <div className="h-full overflow-y-auto px-16 pt-8">
             <MenuList variant="mobile" handleCloseMenu={closeMenu} />
           </div>
         </div>
