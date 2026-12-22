@@ -72,19 +72,17 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
                     }
                     aria-expanded={isOpen}
                     aria-controls={`submenu-${item.label}`}
-                    className={`m-auto relative !text-font !px-2 font-semibold transition-transform duration-200 ${
+                    className={`m-auto !border-none !bg-transparent relative !text-font !px-2 font-semibold transition-transform duration-200 ${
                       isDropdownActive ? "!text-accent" : "hover:scale-110"
                     }`}
                   >
                     {t(item.label)}
-                    {/* {item.label} */}
 
                     <Icon
                       icon="chevron"
                       size={20}
-                      className={`transition-transform duration-300 ease-in-out ${
-                        isDropdownActive ? "bg-accent" : "bg-white"
-                      } ${isOpen ? "rotate-180" : "rotate-0"}`}
+                      className={`transition-transform duration-300 ease-in-out              
+                      ${isOpen ? "rotate-180" : "rotate-0"}`}
                     />
                   </Button>
 
@@ -95,7 +93,7 @@ const MenuList = ({ variant, handleCloseMenu }: Props) => {
                     }`}
                   >
                     <div className="overflow-hidden">
-                      <ul className="mt-4 grid min-w-48 gap-8 bg-black p-4">
+                      <ul className="mt-4 grid min-w-48 gap-8 bg-white p-4">
                         {item.children.map((child) => (
                           <MenuLink
                             key={child.label}

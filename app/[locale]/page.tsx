@@ -9,6 +9,8 @@ import AccentHeader from "@/components/shared/headers/AccentHeader";
 import EventsLIst from "@/components/shared/posts/EventsLIst";
 import { Post } from "../models/postModel";
 import { getTranslations } from "next-intl/server";
+import Columns from "@/components/shared/Columns";
+import AccentHeaderSmall from "@/components/shared/headers/AccentHeaderSmall";
 
 export const metadata: Metadata = {
   title: "Komisja Pracowników i Pracownic z Ameryki Łacińskiej w Polsce",
@@ -73,6 +75,29 @@ export default async function HomePage() {
     console.error("Błąd pobierania wpisów:", error);
   }
 
+  const columnsData = [
+    {
+      id: "1",
+      subHeader: t("whatWeDoMessage-1"),
+    },
+    {
+      id: "2",
+      subHeader: t("whatWeDoMessage-2"),
+    },
+    {
+      id: "3",
+      subHeader: t("whatWeDoMessage-3"),
+    },
+    {
+      id: "4",
+      subHeader: t("whatWeDoMessage-4"),
+    },
+    {
+      id: "5",
+      subHeader: t("whatWeDoMessage-5"),
+    },
+  ];
+
   return (
     <>
       <section className="bg-[url('/images/hero.webp')] bg-cover bg-center">
@@ -116,9 +141,9 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="mt-10">
-        <div className="container">
-          <div className="my-20 lg:flex  gap-10">
+      <section>
+        <div className="container py-24">
+          <div className=" lg:flex  gap-10">
             <div className="flex-1 ">
               <AccentHeader message={t("whoWeAre")} className="!mb-10" />
 
@@ -159,28 +184,27 @@ export default async function HomePage() {
               </ButtonLink> */}
             </div>
           </div>
-
-          <SideBorder />
+        </div>{" "}
+        <SideBorder />
+      </section>
+      <section>
+        <div className="container grid gap-8 py-24">
+          <AccentHeader message={t("whatWeDo")} className="!mb-10" />
+          <Columns columns={columnsData} />
+          <AccentHeaderSmall
+            message={t("whatWeDoMessage-6")}
+            className="text-lg"
+          />
         </div>
       </section>
       <section>
-        <div className="container grid gap-4 my-16">
-          <h2 className="font-bold text-xl">{t("whatWeDo")}</h2>
-          <p>{t("whatWeDoMessage-1")}</p>
-          <p>{t("whatWeDoMessage-2")}</p>
-          <p>{t("whatWeDoMessage-3")}</p>
-          <p>{t("whatWeDoMessage-4")}</p>
-          <p>{t("whatWeDoMessage-5")}</p>
-          <p>{t("whatWeDoMessage-6")}</p>
-        </div>
-      </section>
-      <section>
-        <div className="container my-20 grid grid-cols-1 items-stretch gap-20 md:grid-cols-2">
-          <div className="relative min-h-64 w-full">
+        <div className="container py-24 grid grid-cols-1 items-stretch gap-20 md:grid-cols-2">
+          <div className="relative min-h-[30rem] w-full">
             <Image
-              src="/images/who-we-are-img.JPG"
+              src="/images/IMG_2.webp"
               alt="Demonstracja"
               fill
+              unoptimized
               className="object-cover"
             />
           </div>
@@ -193,23 +217,46 @@ export default async function HomePage() {
       </section>
 
       <section>
-        <div className="container my-20 grid grid-cols-1 items-stretch gap-20 md:grid-cols-2">
-          <div>
+        <div className="container py-24 flex flex-col lg:flex-row gap-20">
+          <div className="lg:w-2/3">
             <AccentHeader message={t("perspectives")} className="!mb-8" />
-            <p className="">{t("perspectivesMessage-1")}</p>
-            <p className="mb-4">{t("perspectivesMessage-2")}</p>
-            <p>- {t("perspectivesMessage-3")}</p>
-            <p>- {t("perspectivesMessage-4")}</p>
-            <p className="mb-4">- {t("perspectivesMessage-5")}</p>
-            <p>{t("perspectivesMessage-6")}</p>
-            <p>{t("perspectivesMessage-7")}</p>
+            <div className="grid gap-4">
+              <p className="">{t("perspectivesMessage-1")}</p>
+              <p className="mb-4">{t("perspectivesMessage-2")}</p>
+              <p className="flex gap-4 ">
+                {" "}
+                <Icon icon={"check"} size={20} className={`!bg-accent`} />{" "}
+                {t("perspectivesMessage-3")}
+              </p>
+              <p className="flex  gap-4">
+                {" "}
+                <Icon
+                  icon={"check"}
+                  size={20}
+                  className={`!bg-accent shrink-0`}
+                />{" "}
+                {t("perspectivesMessage-4")}
+              </p>
+              <p className=" flex  gap-4">
+                {" "}
+                <Icon
+                  icon={"check"}
+                  size={20}
+                  className={`!bg-accent shrink-0`}
+                />{" "}
+                {t("perspectivesMessage-5")}
+              </p>
+              <p>{t("perspectivesMessage-6")}</p>
+              <p>{t("perspectivesMessage-7")}</p>
+            </div>
           </div>
 
-          <div className="relative min-h-64 w-full">
+          <div className="relative min-h-[30rem] lg:w-1/3">
             <Image
-              src="/images/who-we-are-img.JPG"
+              src="/images/IMG_1.webp"
               alt="Demonstracja"
               fill
+              unoptimized
               className="object-cover"
             />
           </div>

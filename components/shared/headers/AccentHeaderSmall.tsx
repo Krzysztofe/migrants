@@ -1,10 +1,13 @@
 type Props = {
   message: string;
+  className?: string;
 };
 
-const AccentHeaderSmall = ({ message }: Props) => {
+const AccentHeaderSmall = ({ message, className }: Props) => {
   return (
-    <h3 className="bg-gray-light font-bold px-10 py-6 border-l-10 border-accent">
+    <h3
+      className={`bg-white font-bold px-10 py-6 border-l-16 border-accent ${className ? className : ""}`}
+    >
       {message}
     </h3>
   );

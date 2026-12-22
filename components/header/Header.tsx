@@ -14,7 +14,7 @@ const Header = async () => {
             alt="Logo"
             width={150}
             height={100}
-            className="mr-4 h-auto w-[70px]"
+            className="mr-4 h-auto w-[4rem]"
             priority
             unoptimized
           />

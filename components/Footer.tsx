@@ -10,25 +10,31 @@ const Footer = async () => {
     <footer className="">
       <div className=" bg-accent text-white">
         <div className="container py-20">
-          <p className="mb-8 font-bold">{t(`contact`)} </p>
-
-          <div className="flex items-center gap-4">
-            <ButtonLink link="https://www.facebook.com/STLPOL" target="_blank">
-              <Icon icon={"facebook"} size={50} className={`bg-white`} />
-            </ButtonLink>
-            <ButtonLink link="https://www.instagram.com/sindicatolatampl/">
-              <Icon icon={"instagram"} size={50} className={`bg-white`} />
-            </ButtonLink>
-            <div>E-mail: komisja.latam@ozzip.pl</div>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+            {" "}
+            <p className="text-lg font-bold sm:border-r-2 pr-16">
+              {t(`contact`)}{" "}
+            </p>
+            <div className="sm:pl-16">E-mail: komisja.latam@ozzip.pl</div>
+            <div className="flex gap-4 sm:ml-auto">
+              <ButtonLink
+                link="https://www.facebook.com/STLPOL"
+                target="_blank"
+              >
+                <Icon icon={"facebook"} size={40} className={`bg-white`} />
+              </ButtonLink>
+              <ButtonLink link="https://www.instagram.com/sindicatolatampl/">
+                <Icon icon={"instagram"} size={40} className={`bg-white`} />
+              </ButtonLink>
+            </div>
           </div>
         </div>
       </div>
       <div className="container  py-20 flex flex-col gap-20 md:flex-row">
-        <div>
-          <p className="mt-10">{t("subheader")}</p>
-        </div>
-        <div className="">
-          <div className="mt-10 w-full">
+        <p className=" flex-2">{t("subheader")}</p>
+
+        <div className="flex-1">
+          <div className=" w-full">
             <Image
               src="/images/ministry.png"
               alt="Logo ministerstwa"
@@ -45,7 +51,7 @@ const Footer = async () => {
               "https://www.gov.pl/web/rodzina/ogloszenie-konkursu-ofert-razem-mozemy-wiecej-w-ramach-resortowego-programu-aktywizacyjnego-dla-cudzoziemcow-na-rok-2026"
             }
             variant="underline"
-            className="flex items-center gap-4"
+            className="flex items-center gap-4 text-left"
           >
             {t("ministryLink")}
             {
