@@ -13,7 +13,7 @@ const MobileMenu = () => {
   };
 
   return (
-    <div className="relative ml-auto h-full lg:hidden ">
+    <div className="relative ml-auto h-full xl:hidden ">
       {/* Overlay */}
       {isOpenMenu && (
         <div

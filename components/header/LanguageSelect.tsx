@@ -8,12 +8,12 @@ import { Locale, locales } from "../../data/locales";
 import { SelectFieldController } from "../inputs/select-field/SelectFieldController";
 
 const categorySelectOptions = [
-  { floatingLabel: "Polski", value: "pl" },
-  { floatingLabel: "English", value: "en" },
-  { floatingLabel: "Español", value: "es" },
-  { floatingLabel: "Українська", value: "ru" },
-  { floatingLabel: "Türkçe", value: "tr" },
-  { floatingLabel: "ქართული", value: "ka" },
+  { floatingLabel: "PL", value: "pl" },
+  { floatingLabel: "EN", value: "en" },
+  { floatingLabel: "ES", value: "es" },
+  { floatingLabel: "RU", value: "ru" },
+  { floatingLabel: "TR", value: "tr" },
+  { floatingLabel: "KA", value: "ka" },
 ];
 
 type HeaderFormValues = {
@@ -57,7 +57,7 @@ const LanguageSelect = () => {
   return (
     <div>
       <FormProvider {...methods}>
-        <form className="w-[12rem]" onSubmit={(e) => e.preventDefault()}>
+        <form className="w-[6rem]" onSubmit={(e) => e.preventDefault()}>
           <SelectFieldController
             name="language"
             options={categorySelectOptions.map(({ value, floatingLabel }) => ({

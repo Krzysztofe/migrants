@@ -29,13 +29,33 @@
   },
 
   "home": {
-    "heroHeader": "Polonya'daki Latin Amerikalı İşçiler Komitesi",
+    "heroHeader": "Polonya'daki Latin Amerikalı Kadın ve Erkek İşçiler Komisyonu",
     "heroSubheader": "Alt başlık",
-    "heroBtn": "Sendikayla iletişime geçin",
+    "heroBtn": "Sendika ile iletişime geçin",
     "news": "Haberler",
     "newsBtn": "Tüm haberler",
     "upcoming": "Yaklaşan etkinlikler",
-    "upcomingBtn": "Tüm yaklaşan etkinlikler"
+    "upcomingBtn": "Tüm yaklaşan etkinlikler",
+    "whoWeAre": "Biz kimiz?",
+    "whoWeAreMessage-1": "Biz, Polonya'daki Latin Amerikalı İşçiler Birliği olarak OZZ Inicjatywa Pracownicza sendikası bünyesinde faaliyet gösteren bir komisyonuz. Latin Amerikalı işçileri bir araya getirmeyi, onlara danışmanlık ve destek sağlamayı, bilgilendirme, dayanışma ve katılım için alanlar oluşturmayı amaçlıyoruz.",
+    "whoWeAreMessage-2": "Bizi ortak bir dil ve işçiler olarak ihtiyaçlarımızı, haklarımızı ve yükümlülüklerimizi öğrenme isteğimiz bir araya getiriyor.",
+    "whatWeDo": "Neler yapıyoruz?",
+    "whatWeDoMessage-1": "Çalışmalarımız; işçi hakları konusunda bilgilendirmeyi, rehberliğe ihtiyaç duyan kişileri dinlemeyi ve onlara destek olmayı, iş yerindeki koşulların takip edilmesine yardımcı olmayı, iletişimi kolaylaştırmayı ve görevlerimiz ile sorumluluklarımız konusunda farkındalığı artırmayı kapsamaktadır.",
+    "whatWeDoMessage-2": "Toplantılar, atölye çalışmaları, genel toplantılar ve bilgilendirme faaliyetleri aracılığıyla daha fazla insanın haklarını öğrenmesini, nereden yardım alabileceğini bilmesini ve iş yerindeki zorluklarla tek başına mücadele etmemesinin önemini anlamasını sağlamaya çalışıyoruz.",
+    "whatWeDoMessage-3": "Birden fazla kişi iş yerinde aynı sorunla karşılaştığında, örgütlenmeleri, neyi değiştirmek istediklerine birlikte karar vermeleri ve taleplerini işverene iletmeleri için onlara destek oluyoruz.",
+    "whatWeDoMessage-4": "Daha bilinçli, daha aktif ve daha dayanışmacı bir topluluk oluşturuyoruz. Verilen her danışmanlık, sağlanan her destek ve bize başvuran her kişi ileriye doğru atılan yeni bir adımdır.",
+    "whatWeDoMessage-5": "Çünkü sendika yalnızca sorunlara müdahale etmek için değil, aynı zamanda sorunları önlemek, işçileri bilgilendirmek, örgütlemek ve güçlendirmek için de vardır.",
+    "whatWeDoMessage-6": "En büyük gücümüz, herkesin birliği ve aktif katılımıdır.",
+    "joinUnion": "Sendikaya üye olmak ne anlama gelir?",
+    "joinUnionMessage": "Sendikaya üye olduğunuzda, iş yerinde bir sorun yaşarsanız sendikaya başvurabilir ve haklarınızı savunmak için destek isteyebilirsiniz. Mevcut kaynaklara bağlı olarak hukuki, sosyal veya maddi yardım talebinde de bulunabilirsiniz. Sendika üyesi olarak toplantılara katılabilir, görüşülmesini istediğiniz konuları önerebilir, oy kullanabilir ve sendikal görevlere aday olabilirsiniz.",
+    "perspectives": "Önümüzdeki yıl için hedeflerimiz",
+    "perspectivesMessage-1": "Amacımız, örgütümüzü daha da güçlendirmek ve ortak faaliyetlerimizi genişletmek olacaktır.",
+    "perspectivesMessage-2": "Belirlediğimiz hedefler arasında şunlar yer almaktadır:",
+    "perspectivesMessage-3": "Grev kampanyasını ve işçilerin örgütlenme faaliyetlerini desteklemek.",
+    "perspectivesMessage-4": "Sendikal yapımızı ve üyelerimizin katılımını güçlendirmemizi sağlayacak projeler araştırmak ve geliştirmek.",
+    "perspectivesMessage-5": "Diğer uluslararası topluluklarla bağlantılar kurmak ve bütünleşmek, iş birliği ve dayanışma ağımızı genişletmek.",
+    "perspectivesMessage-6": "Gelişmeye devam etmek, seslerimizi birleştirmek ve işçilerin aktif olarak katılabilecekleri, bilgi edinebilecekleri ve örgütlenebilecekleri alanlar oluşturmak istiyoruz.",
+    "perspectivesMessage-7": "Önümüzde uzun bir yol var ve aramıza katılan herkes bu hedefleri gerçekleştirmemize katkıda bulunuyor."
   },
 
   "LabourLawPage": {

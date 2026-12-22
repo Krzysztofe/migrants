@@ -1,10 +1,11 @@
+import React from "react";
 import ButtonLink from "./buttons/ButtonLink";
 import Icon from "./Icon";
 
 type Column = {
   id: string;
   header?: string;
-  subHeader: string;
+  subHeader: string | React.ReactNode;
   btnMsg?: string;
   link?: string;
 };
@@ -15,7 +16,7 @@ type Props = {
 
 const Columns = ({ columns }: Props) => {
   return (
-    <ul className="flex flex-col xl:flex-row flex-wrap justify-center gap-8">
+    <ul className="flex flex-col md:flex-row flex-wrap justify-center gap-8">
       {columns.map(({ id, header, subHeader, btnMsg, link }) => (
         <li
           key={id}
@@ -27,7 +28,7 @@ const Columns = ({ columns }: Props) => {
             </h3>
           )}
 
-          <p className="">{subHeader}</p>
+          <div className="">{subHeader}</div>
 
           {btnMsg && link && (
             <ButtonLink target="_blank" link={link} variant="underline">

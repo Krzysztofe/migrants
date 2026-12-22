@@ -82,19 +82,21 @@ export default async function HomePage() {
     },
     {
       id: "2",
-      subHeader: t("whatWeDoMessage-2"),
+      subHeader: (
+        <>
+          <p> {t("whatWeDoMessage-2")}</p>{" "}
+          <p className="mt-8">{t("whatWeDoMessage-3")}</p>
+        </>
+      ),
     },
     {
       id: "3",
-      subHeader: t("whatWeDoMessage-3"),
-    },
-    {
-      id: "4",
-      subHeader: t("whatWeDoMessage-4"),
-    },
-    {
-      id: "5",
-      subHeader: t("whatWeDoMessage-5"),
+      subHeader: (
+        <>
+          <p> {t("whatWeDoMessage-4")}</p>{" "}
+          <p className="mt-8">{t("whatWeDoMessage-5")}</p>
+        </>
+      ),
     },
   ];
 
@@ -104,7 +106,7 @@ export default async function HomePage() {
         <div className="bg-black/30">
           <div className="container flex flex gap-10 py-24 ">
             <div className=" bg-accent max-w-[61rem] py-8 p-4 sm:px-24">
-              <h1 className="text-xl text-white font-extrabold">
+              <h1 className="text-xl text-white font-extrabold ">
                 {t("heroHeader")}
               </h1>
               {/* <div className="my-6 text-lg text-white lg:w-2/3">
@@ -185,7 +187,9 @@ export default async function HomePage() {
             </div>
           </div>
         </div>{" "}
-        <SideBorder />
+        <div className="container">
+          <SideBorder />
+        </div>
       </section>
       <section>
         <div className="container grid gap-8 py-24">

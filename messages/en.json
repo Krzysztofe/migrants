@@ -35,7 +35,27 @@
     "news": "Latest News",
     "newsBtn": "All News",
     "upcoming": "Upcoming Events",
-    "upcomingBtn": "All Upcoming Events"
+    "upcomingBtn": "All Upcoming Events",
+    "whoWeAre": "Who are we?",
+    "whoWeAreMessage-1": "We are the Union of Latin American Workers in Poland, a committee of the OZZ Inicjatywa Pracownicza trade union. We aim to unite, guide and support Latin American workers by creating spaces for information, support and participation.",
+    "whoWeAreMessage-2": "We are united by a shared language and a desire to understand our needs, rights and obligations as workers.",
+    "whatWeDo": "What do we do?",
+    "whatWeDoMessage-1": "Our work involves providing information on employment rights, listening to and supporting those who need guidance, assisting with the resolution of workplace issues, facilitating communication and raising awareness of our obligations and responsibilities.",
+    "whatWeDoMessage-2": "Through meetings, workshops, gatherings and information sessions, we aim to ensure that more people are aware of their rights, know where to turn for help and understand the importance of not facing workplace difficulties alone.",
+    "whatWeDoMessage-3": "When someone has a problem at work, we review their case and look for a solution together. If they decide to file a complaint, we guide them on where and how to do so and support them throughout the process.",
+    "whatWeDoMessage-4": "We are building a more informed, engaged and united community. Every piece of advice, every instance of support and every person who reaches out represents a step forward.",
+    "whatWeDoMessage-5": "Because a trade union does not exist merely to respond to problems; it also exists to prevent them, to inform, to organise and to empower workers.",
+    "whatWeDoMessage-6": "Our greatest strength lies in our unity and everyone’s participation.",
+    "joinUnion": "What does joining the union mean?",
+    "joinUnionMessage": "By joining, you can turn to the union if you have a problem at work and ask for its support in defending your rights. You can also request legal, social or material assistance, depending on the resources available. As a member of the union, you can take part in meetings, suggest issues to address, vote and stand for election to union positions.",
+    "perspectives": "Looking ahead to the coming year",
+    "perspectivesMessage-1": "Our objectives will be to continue strengthening our organisation and expanding our collective work.",
+    "perspectivesMessage-2": "Among the goals we have set are:",
+    "perspectivesMessage-3": "To support the strike campaign and workers’ organising efforts.",
+    "perspectivesMessage-4": "To identify and develop projects that enable us to strengthen the union’s structure and participation.",
+    "perspectivesMessage-5": "To forge links and engage with other international communities, expanding our network of collaboration and support.",
+    "perspectivesMessage-6": "We want to continue growing, bringing together voices and building spaces where workers can participate, stay informed and organise.",
+    "perspectivesMessage-7": "The journey continues, and every person who joins us helps to make it possible."
   },
 
   "LabourLawPage": {

@@ -35,7 +35,27 @@
     "news": "Noticias",
     "newsBtn": "Todas las noticias",
     "upcoming": "Próximos eventos",
-    "upcomingBtn": "Todos los próximos eventos"
+    "upcomingBtn": "Todos los próximos eventos",
+    "whoWeAre": "¿Quiénes somos?",
+    "whoWeAreMessage-1": "Somos el Sindicato de Trabajadores Latinoamericanos en Polonia, una comisión del sindicato polaco OZZ Inicjatywa Pracownicza. Buscamos unir, orientar y acompañar a los trabajadores latinoamericanos, por medio de espacios de información, apoyo y participación.",
+    "whoWeAreMessage-2": "Nos une un mismo idioma y el interés de conocer nuestras necesidades, derechos y obligaciones como trabajadores.",
+    "whatWeDo": "¿Qué hacemos?",
+    "whatWeDoMessage-1": "Nuestro trabajo consiste en informar sobre los derechos laborales, escuchar y acompañar a quienes necesitan orientación, apoyar en el seguimiento de situaciones laborales, facilitar la comunicación y promover el conocimiento de nuestras obligaciones y responsabilidades como trabajadores extranjeros en Polonia.",
+    "whatWeDoMessage-2": "A través de reuniones, talleres, encuentros y actividades informativas, buscamos que más personas conozcan sus derechos, sepan a dónde o a quién acudir, y comprendan la importancia de no enfrentar las dificultades laborales de forma aislada.",
+    "whatWeDoMessage-3": "Cuando alguien tiene un problema en el trabajo, revisamos su caso y buscamos una solución junto con esa persona. Si decide presentar una denuncia, le orientamos sobre dónde y cómo hacerlo y le acompañamos durante el proceso.",
+    "whatWeDoMessage-4": "Estamos construyendo una comunidad más informada que participa unida. Cada orientación, cada acompañamiento y cada persona que se acerca es un paso adelante.",
+    "whatWeDoMessage-5": "Porque un sindicato no solamente existe para responder ante los problemas; también existe para prevenirlos, informar, organizar y fortalecer a los trabajadores.",
+    "whatWeDoMessage-6": "Nuestra mayor fortaleza es la unión y la participación de todos.",
+    "joinUnion": "¿Qué significa afiliarte?",
+    "joinUnionMessage": "Al afiliarte, puedes acudir a nosotros si tienes un problema en el trabajo para que te ayudemos a defender tus derechos. También puedes solicitar ayuda jurídica, social o material, según los recursos disponibles. Como miembro puedes participar en las reuniones, proponer qué temas trabajar, votar y presentarte a cargos sindicales.",
+    "perspectives": "Mirando hacia el próximo año",
+    "perspectivesMessage-1": "Nuestros objetivos serán seguir fortaleciendo nuestra organización y ampliar nuestro trabajo colectivo.",
+    "perspectivesMessage-2": "Entre las metas planteadas están:",
+    "perspectivesMessage-3": "Apoyar la campaña de huelgas y las acciones de organización de los trabajadores.",
+    "perspectivesMessage-4": "Buscar y desarrollar proyectos que nos permitan fortalecer la estructura y participación sindical.",
+    "perspectivesMessage-5": "Crear vínculos e integrar a otras comunidades internacionales, para ampliar nuestra red de colaboración y apoyo.",
+    "perspectivesMessage-6": "Queremos seguir creciendo, sumando voces y construyendo espacios donde los trabajadores puedan participar, informarse y organizarse para defender sus derechos.",
+    "perspectivesMessage-7": "El camino continúa y cada persona que se integra contribuye a hacerlo posible."
   },
 
   "LabourLawPage": {

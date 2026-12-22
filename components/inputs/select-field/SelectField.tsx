@@ -134,7 +134,7 @@ const SelectField = ({
           aria-expanded={open}
           onClick={() => !disabled && setOpen((o) => !o)}
           onKeyDown={handleKeyDown}
-          className={`flex w-full items-center justify-between border border-gray bg-white p-3 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 ${disabled ? "cursor-not-allowed opacity-50" : "cursor-pointer"} `}
+          className={`flex w-full items-center justify-between border border-gray-primary bg-white p-3 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 ${disabled ? "cursor-not-allowed opacity-50" : "cursor-pointer"} `}
         >
           <span className={!selectedOption ? "text-gray-400" : ""}>
             {selectedOption ? selectedOption.label : placeholder}
@@ -150,7 +150,7 @@ const SelectField = ({
         {open && (
           <ul
             role="listbox"
-            className="absolute left-0 top-1/2 z-20 w-full -translate-y-1/2 overflow-hidden border border-gray bg-white shadow-md"
+            className="absolute left-0  z-20 w-full overflow-hidden border border-gray bg-white shadow-md"
           >
             {options.map((option, idx) => (
               <li
